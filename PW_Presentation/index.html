@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+		<title>Mathematische Modellierung von sozialen Systemen</title>
+
+		<link rel="stylesheet" href="../dist/reset.css">
+		<link rel="stylesheet" href="../dist/reveal.css">
+		<link rel="stylesheet" href="../dist/theme/serif.css">
+
+		<!-- Theme used for syntax highlighted code -->
+		<link rel="stylesheet" href="../plugin/highlight/monokai.css">
+
+		<link rel="stylesheet" href="../css/PW_style.css">
+	</head>
+	<body>
+		<div class="reveal">
+			<div class="slides">
+				<section><span style="color: firebrick;">Projektwerkstatt Antrag WiSe 2026/7:</span><h1><span>Mathematische Modellierung von sozialen Systemen</span></h1></section>
+				<section data-auto-animate><h2>Wieso Modellierung?</h2>
+					<div style="columns: 2;">
+						<ul>
+							<li class="fragment">Modelle unterliegen die Welt</li>
+							<li class="fragment">Gemeinsamer meta-Ansatz</li>
+						</ul>
+						<ul class="fragment"> Hauptansätze:
+							<li class="fragment">Mathematik: fundamental aber esoterisch</li>
+							<li class="fragment">(Empirische) Soziologie: soziale Systemen gute Beispiele; MES bietet inderziplinäre Erfahrung</li>
+						</ul>
+					</div>
+					<aside class="notes"><ul>
+						<li>Modellen unterliegen unsere Welt und dienen sowohl zur Analysierung als auch Gestalt; Verständnis der Philosophie ist ratsam.</li><li> in der Wissenschaft, wir verwenden Modellen und betrachten die Vor-/Nachteile oder Begründung davon, aber selten Zeit für Epistemologie; wie kann man Modellen zw. Fächer vergleichen?</li> <li>Wir werden haputsächlich Modellierung von einer mathematische und einer soziologischer Perspektive; soziale Systemen kritisch zu verstehen beim Einsatz von Wissenschaft in der Gesellschaft</li> 
+					</ul></aside>
+				</section>
+				<section><h2>Ergänzung zur Angeboten der TU</h2>
+					Erwartete Kompetenzen:
+					<ul>
+						<li class="fragment">Theoretisches Verständnis von Modellierung</li>
+						<li class="fragment">Präktische Erfarhung mit mathematischen & soziologischen Modelle</li>
+						<li class="fragment">Verbesserte Kontextualisierung des Wissens</li>
+						<li class="fragment">Kommunikation und Austausch mit anderen Bereichen, Kritik</li>
+						<li class="fragment">Interdiziplinäre Kollaboration</li>
+					</ul>
+					<aside class="notes">
+						Dieses Modul ist nicht als Ersatz vorgesehen, sondern als bereichernde Ergänzung.
+						Nicht ein Kompetenz an sich, aber es ist auch wichtig, dass Student*innen Erfahrung bekommen, dass berufliche Vorteile sein können.
+					</aside>
+				</section>
+				<section data-auto-animate><h2>Modul:</h2> 
+					<ul >
+						<li class="fragment">2–3 Themen pro Semester</li>
+						<li class="fragment">Theorie: Lesegruppe $\to$ Praxis: Werkstatt</li>
+					</ul>
+					<!--Übersetzt von Word-Tabelle mit Anthropic Claude-->
+					<style>
+						.semesterplan-wrap {
+						font-family: 'Calibri', 'Segoe UI', Arial, sans-serif;
+						color: #000;
+						width: 100%;
+						max-width: 100%;
+						overflow-x: auto;       /* fallback: scroll instead of clipping if it still can't fit */
+						box-sizing: border-box;
+						}
+						.semesterplan-table {
+						border-collapse: collapse;
+						margin: 0 auto;          /* keeps it centered, including in the overflow fallback */
+						table-layout: fixed;
+						width: 100%;              /* shrink/grow to fit the bounding box */
+						max-width: 100%;
+						}
+						.semesterplan-table th,
+						.semesterplan-table td {
+						border: 1.5px solid #000;
+						text-align: center;
+						vertical-align: middle;
+						padding: 6px 4px;
+						overflow: hidden;
+						}
+						.semesterplan-table col.week {
+						width: 6.25%;            /* 1/16 of the table — scales proportionally, no fixed px */
+						}
+						/* Row 1: title */
+						.sp-title {
+						font-size: 1.3em;
+						font-weight: 400;
+						padding: 10px;
+						}
+						/* Row 2: week numbers */
+						.sp-week-num {
+						font-size: 1.1em;
+						}
+						/* Vertical "Woche:" label, spanning rows 2-4 */
+						.sp-woche-label {
+						writing-mode: vertical-rl;
+						transform: rotate(180deg);
+						font-size: 1.1em;
+						letter-spacing: 1px;
+						}
+						/* Row 3: theme bands */
+						.sp-thema {
+						font-size: 1.05em;
+						}
+						.sp-thema1 { background-color: #fdf6c9; }
+						.sp-thema2 { background-color: #fdf6c9; }
+						.sp-thema3 { background-color: #fbe2cf; }
+						/* Row 4: vertical activity labels */
+						.sp-activity {
+						writing-mode: vertical-rl;
+						transform: rotate(180deg);
+						font-size: 0.95em;
+						padding-top: 14px;
+						padding-bottom: 14px;
+						height: auto;
+						min-height: 120px;
+						}
+
+						/* Column color coding (applies to week-number row + activity row) */
+						.sp-col-intro   { background-color: #e8dff0; } /* lavender: Einführung / Flex-Tag */
+						.sp-col-lesung  { background-color: #d9e6f5; } /* blue: Lesung / Modelle */
+						.sp-col-werk    { background-color: #dcecd6; } /* green: Werkstatt */
+						.sp-col-praes   { background-color: #f7d9d9; } /* red/pink: Präsentationen */
+						.sp-blank       { background-color: #ffffff; }
+					</style>
+
+					<div class="semesterplan-wrap, fragment">
+						<table class="semesterplan-table">
+						<colgroup>
+							<col class="week">
+							<col class="week">
+							<col class="week"><col class="week"><col class="week"><col class="week">
+							<col class="week"><col class="week"><col class="week"><col class="week">
+							<col class="week">
+							<col class="week"><col class="week"><col class="week"><col class="week">
+							<col class="week">
+						</colgroup>
+
+						<!-- Row 1: Title -->
+						<tr>
+							<td colspan="16" class="sp-title">3-Thema Semesterplan:</td>
+						</tr>
+
+						<!-- Row 2: "Woche:" label + week numbers -->
+						<tr>
+							<td rowspan="3" class="sp-woche-label">Woche:</td>
+							<td class="sp-week-num sp-col-intro">1</td>
+							<td class="sp-week-num sp-col-lesung">2</td>
+							<td class="sp-week-num sp-col-lesung">3</td>
+							<td class="sp-week-num sp-col-werk">4</td>
+							<td class="sp-week-num sp-col-praes">5</td>
+							<td class="sp-week-num sp-col-lesung">6</td>
+							<td class="sp-week-num sp-col-lesung">7</td>
+							<td class="sp-week-num sp-col-werk">8</td>
+							<td class="sp-week-num sp-col-praes">9</td>
+							<td class="sp-week-num sp-col-intro">10</td>
+							<td class="sp-week-num sp-col-lesung">11</td>
+							<td class="sp-week-num sp-col-lesung">12</td>
+							<td class="sp-week-num sp-col-werk">13</td>
+							<td class="sp-week-num sp-col-praes">14</td>
+							<td class="sp-week-num sp-col-intro">15</td>
+						</tr>
+
+						<!-- Row 3: Thema bands -->
+						<tr>
+							<td class="sp-blank"></td>
+							<td colspan="4" class="sp-thema sp-thema1">Thema 1:</td>
+							<td colspan="4" class="sp-thema sp-thema2">Thema 2:</td>
+							<td class="sp-blank"></td>
+							<td colspan="4" class="sp-thema sp-thema3">Thema 3:</td>
+							<td class="sp-blank"></td>
+						</tr>
+
+						<!-- Row 4: vertical activity labels -->
+						<tr>
+							<td class="sp-activity sp-col-intro">Einführung</td>
+							<td class="sp-activity sp-col-lesung">Lesung</td>
+							<td class="sp-activity sp-col-lesung">Modelle</td>
+							<td class="sp-activity sp-col-werk">Werkstatt</td>
+							<td class="sp-activity sp-col-praes">Präsentationen</td>
+							<td class="sp-activity sp-col-lesung">Lesung</td>
+							<td class="sp-activity sp-col-lesung">Modelle</td>
+							<td class="sp-activity sp-col-werk">Werkstatt</td>
+							<td class="sp-activity sp-col-praes">Präsentationen</td>
+							<td class="sp-activity sp-col-intro">Flex-Tag</td>
+							<td class="sp-activity sp-col-lesung">Lesung</td>
+							<td class="sp-activity sp-col-lesung">Modelle</td>
+							<td class="sp-activity sp-col-werk">Werkstatt</td>
+							<td class="sp-activity sp-col-praes">Präsentationen</td>
+							<td class="sp-activity sp-col-intro">Flex-Tag</td>
+						</tr>
+						</table>
+			</div></section>
+			<section><h2>Danke für Ihre Betrachtung</h2><h2>Fragen?</h2></section>
+				
+			</div>
+		</div>
+
+		<script src="../dist/reveal.js"></script>
+		<script src="../plugin/notes/notes.js"></script>
+		<script src="../plugin/markdown/markdown.js"></script>
+		<script src="../plugin/highlight/highlight.js"></script>
+		<script src="../plugin/math/math.js"></script>
+		<script src="../plugin/manim/manim.js"></script>
+		<script src="../plugin/counteract/counteract.js"></script>
+		<script>
+			// More info about initialization & config:
+			// - https://revealjs.com/initialization/
+			// - https://revealjs.com/config/
+			Reveal.initialize({
+				hash: true,
+
+				// Learn about plugins: https://revealjs.com/plugins/
+				plugins: [ RevealMarkdown, RevealHighlight, RevealNotes, RevealMath.KaTeX, RevealManim, CounterAct],
+
+				totalTime: 900,
+
+				counteract: {
+					counters: [
+					{
+						name: 'annotations',
+						selector: '.annotation sup',
+						increment: '.annotation'
+					},
+					{
+						name: 'footnotes',
+						selector: '.footnotes .footnote span',
+						increment: '.footnotes .footnote'
+					},
+					{
+						name: 'endnotes',
+						selector: '.endnote span',
+						increment: '.endnote'
+					}
+				]
+				}
+			});
+		</script>
+	</body>
+</html>
